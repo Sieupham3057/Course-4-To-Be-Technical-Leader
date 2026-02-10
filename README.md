@@ -28,7 +28,10 @@
 ## Bài 12: Cài đặt và triển khai Docker Swarm với image NginX (⌚: 01:02:53) ✔
 ## Bài 13: Luồng Triển Khai Docker Swarm Và Tìm Hiểu Docker Swarm Deploy Zero downtime (⌚: 01:02:08) ✔
 ## Bài 14: Triển khai Docker Swarm với Project Structure Code và Harbor (⌚: 54:06) ✔
-## Bài 15: Full CiCd với Docker Swarm, Jenkin - Jenkin Agent - Harbor - Docker Container (⌚: )
+## Bài 15: Full CiCd với Docker Swarm, Jenkin - Jenkin Agent - Harbor - Docker Container (⌚: Doing)
+## Bài 16: Setup và triển khai Jira - Confluent ... (⌚: Doing) 
+## Bài 17: Tạo Project và workflow trên jira ... (⌚: Doing) 
+## 
 # Sẽ setup để Build Thêm Một Chút Liên Quan Tới AI Trong khóa học này (Vẫn đang tìm hiểu và thử nghiệm chưa build được ngay)
 
 
